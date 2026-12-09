@@ -114,8 +114,6 @@ French / Français
 
 * 🌐 **<a href="https://www.tvchannellists.com/" target="_blank" rel="noopener noreferrer">TVCL</a>** - TV Channel Index
 * ⭐ **<a href="https://ntv.st/" target="_blank" rel="noopener noreferrer">NTV</a>**, <a href="https://ntvs.cx/" target="_blank" rel="noopener noreferrer">2</a> - TV / Sports / Aggregator / <a href="https://ntvx.link/" target="_blank" rel="noopener noreferrer">Mirrors</a> / <a href="https://discord.gg/uY3ud5gcpW" target="_blank" rel="noopener noreferrer">Discord</a>
-* ⭐ **<a href="https://streamsports99.is/live-tv" target="_blank" rel="noopener noreferrer">StreamSports99</a>** - TV / Sports / <a href="https://streamsports99.website/" target="_blank" rel="noopener noreferrer">Mirrors</a> / <a href="https://streamsports99.is/vpns" target="_blank" rel="noopener noreferrer">Bypass Blocks</a> / <a href="https://discord.gg/sUwU528aRn" target="_blank" rel="noopener noreferrer">Discord</a>
-* ⭐ **<a href="https://sportsbite.org/channels" target="_blank" rel="noopener noreferrer">SportsBite TV</a>**, <a href="https://sportsbite.org/channels" target="_blank" rel="noopener noreferrer">2</a> - TV / Sports / <a href="https://t.me/+Zo7CoigxqRczMjRk" target="_blank" rel="noopener noreferrer">Telegram</a> / <a href="https://discord.gg/Qg7uRXWAhU" target="_blank" rel="noopener noreferrer">Discord</a>
 * ⭐ **<a href="https://thedaddy.li/" target="_blank" rel="noopener noreferrer">DaddyLive TV</a>**, <a href="https://daddylive.pk/" target="_blank" rel="noopener noreferrer">2</a> - TV / Sports / <a href="https://t.me/+8uBUT1-0B741NTll" target="_blank" rel="noopener noreferrer">Telegram</a>
 * ⭐ **<a href="https://famelack.com/" target="_blank" rel="noopener noreferrer">Famelack</a>** - TV / Sports / Globe Style
 * <a href="https://titantv.com/" target="_blank" rel="noopener noreferrer">TitanTV</a> - Live TV Listings / TV Schedule
@@ -132,7 +130,6 @@ French / Français
 * <a href="https://tvexplorer.live/" target="_blank" rel="noopener noreferrer">⁠TV Explorer</a> - TV / Sports
 * <a href="https://pflix.net/live" target="_blank" rel="noopener noreferrer">⁠PFlix Live</a> - TV / Sports
 * <a href="https://www.cxtvlive.com/" target="_blank" rel="noopener noreferrer">CXtv</a> - TV / Sports
-
 * <a href="https://watchtvs.live/" target="_blank" rel="noopener noreferrer">WatchTVs</a> - TV
 * <a href="https://www.globalfreetv.com/" target="_blank" rel="noopener noreferrer">Global Free TV</a> - TV / <a href="https://discord.com/invite/pPaerCghRN" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://vipotv.com/" target="_blank" rel="noopener noreferrer">vipotv</a> - TV / Sports
