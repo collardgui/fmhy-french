@@ -52,6 +52,7 @@ French / Français
 * <a href="https://aether.ist/" target="_blank" rel="noopener noreferrer">Aether</a>, <a href="https://aether.cx/" target="_blank" rel="noopener noreferrer">2</a> - Movies / TV / Anime / Auto-Next / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md" target="_blank" rel="noopener noreferrer">Extensions</a> / <a href="https://discord.gg/MadMF7xb5q" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://frembed.uno/" target="_blank" rel="noopener noreferrer">frembed</a> - Movies / TV / Anime / Dub
 * <a href="https://movix.online/" target="_blank" rel="noopener noreferrer">Movix</a> - Movies / TV / Anime
+* <a href="https://miaw.tv/" target="_blank" rel="noopener noreferrer">Miaw</a>, <a href="https://miaw.info/" target="_blank" rel="noopener noreferrer">2</a> - Movies / TV / Anime
 * <a href="https://www.dulourd.boo/" target="_blank" rel="noopener noreferrer">dulourd</a> - Movies / TV / Geoblocked
 * <a href="https://bowdtv.com/" target="_blank" rel="noopener noreferrer">⁠Bowd</a> - Movies / TV / Live TV
 * <a href="https://mfp666.blogspot.com/" target="_blank" rel="noopener noreferrer">Paradise lost.666</a> - Classic French Movies / TV / Music
@@ -76,6 +77,7 @@ French / Français
 * <a href="https://anime-sama.to/" target="_blank" rel="noopener noreferrer">anime-sama</a>, <a href="https://anime-sama.pw/" target="_blank" rel="noopener noreferrer">2</a> - Anime
 * <a href="https://french-anime.com/" target="_blank" rel="noopener noreferrer">French Anime</a> - Anime / Sub / 1080p
 * <a href="https://dessinanime.cc/" target="_blank" rel="noopener noreferrer">dessinanime</a> - Cartoons / Anime
+* <a href="https://miaw.ltd/" target="_blank" rel="noopener noreferrer">Miaw Sports</a> - Live TV / Sports
 * <a href="https://fstv.rest/" target="_blank" rel="noopener noreferrer">FSTV</a> - Live TV
 * <a href="https://witv.football/" target="_blank" rel="noopener noreferrer">WITV</a> - Live TV
 * <a href="https://www.molotov.tv/" target="_blank" rel="noopener noreferrer">molotov.tv</a> - Live TV
@@ -119,7 +121,6 @@ French / Français
 * <a href="https://titantv.com/" target="_blank" rel="noopener noreferrer">TitanTV</a> - Live TV Listings / TV Schedule
 * <a href="https://cinevid.sbs/channels" target="_blank" rel="noopener noreferrer">Cinevid</a> - TV / Sports / <a href="https://cinevid.link/" target="_blank" rel="noopener noreferrer">Status</a>
 * <a href="https://kool.ws/" target="_blank" rel="noopener noreferrer">kool.to</a>, <a href="https://huhu.to/" target="_blank" rel="noopener noreferrer">huhu.to</a>, <a href="https://vavoo.to/" target="_blank" rel="noopener noreferrer">vavoo.to</a> or <a href="https://oha.to/" target="_blank" rel="noopener noreferrer">oha.to</a> - TV / Sports / European
-* <a href="https://livelive24.com/" target="_blank" rel="noopener noreferrer">Live24</a>, <a href="https://livelive24.st/" target="_blank" rel="noopener noreferrer">2</a> - TV / Sports
 * <a href="https://www.1tube.org/live-tv" target="_blank" rel="noopener noreferrer">1TUbe</a> - TV / Sports
 * <a href="https://tvnow.st/" target="_blank" rel="noopener noreferrer">⁠TVNow</a> - TV / Sports
 * <a href="https://matchora.st/channels" target="_blank" rel="noopener noreferrer">⁠Matchora</a> - TV / Sports
@@ -190,6 +191,7 @@ French / Français
 * <a href="https://thetvapp.plus/" target="_blank" rel="noopener noreferrer">TheTVApp</a>
 * <a href="https://www.rerace.lol/sports/" target="_blank" rel="noopener noreferrer">Rerace</a>
 * <a href="https://mainportal66.com/" target="_blank" rel="noopener noreferrer">MainPortal66</a>
+* <a href="https://full90.org/" target="_blank" rel="noopener noreferrer">⁠Full90</a>
 * <a href="https://www.fctv33go.skin/" target="_blank" rel="noopener noreferrer">⁠FCTV33</a> / <a href="https://t.me/madplay77_b" target="_blank" rel="noopener noreferrer">Telegram</a>
 * <a href="https://vipleague.li/" target="_blank" rel="noopener noreferrer">VIP Box Sports</a>, <a href="https://olympiclive.me/" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://fbstream.st/" target="_blank" rel="noopener noreferrer">3</a> / <a href="https://rentry.co/vipbox-mirrors" target="_blank" rel="noopener noreferrer">Mirrors</a>
 * <a href="http://www.fawanews.sc/" target="_blank" rel="noopener noreferrer">FawaNews</a>
