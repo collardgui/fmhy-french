@@ -123,13 +123,13 @@ French / Français
 * <a href="https://kool.ws/" target="_blank" rel="noopener noreferrer">kool.to</a>, <a href="https://huhu.to/" target="_blank" rel="noopener noreferrer">huhu.to</a>, <a href="https://vavoo.to/" target="_blank" rel="noopener noreferrer">vavoo.to</a> or <a href="https://oha.to/" target="_blank" rel="noopener noreferrer">oha.to</a> - TV / Sports / European
 * <a href="https://www.1tube.org/live-tv" target="_blank" rel="noopener noreferrer">1TUbe</a> - TV / Sports
 * <a href="https://tvnow.st/" target="_blank" rel="noopener noreferrer">⁠TVNow</a> - TV / Sports
-* <a href="https://matchora.st/channels" target="_blank" rel="noopener noreferrer">⁠Matchora</a> - TV / Sports
+* <a href="https://matchora.st/channels" target="_blank" rel="noopener noreferrer">⁠Matchora</a> - TV / Sports / <a href="https://discord.gg/FSnRxxK733" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://play.xumo.com/networks" target="_blank" rel="noopener noreferrer">Xumo Play</a> - TV / US Only
 * <a href="https://ondemand.st/livetv" target="_blank" rel="noopener noreferrer">OnDemand</a>, <a href="https://www.90minutes.pro/" target="_blank" rel="noopener noreferrer">2</a> - TV / Sports / <a href="https://discord.gg/YhXCDd865K" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://pluto.tv/live-tv" target="_blank" rel="noopener noreferrer">Pluto</a>, <a href="https://app-lgwebos.pluto.tv/live-tv" target="_blank" rel="noopener noreferrer">2</a> - TV / Sports / US Only
 * <a href="https://freetvgarden.com/" target="_blank" rel="noopener noreferrer">⁠FreeTVGarden</a> - TV / Sports / Globe Style
 * <a href="https://tvexplorer.live/" target="_blank" rel="noopener noreferrer">⁠TV Explorer</a> - TV / Sports
-* <a href="https://pflix.net/live" target="_blank" rel="noopener noreferrer">⁠PFlix Live</a> - TV / Sports
+* <a href="https://watched.cx/live" target="_blank" rel="noopener noreferrer">Watched</a> - TV / Sports / Signup Required
 * <a href="https://www.cxtvlive.com/" target="_blank" rel="noopener noreferrer">CXtv</a> - TV / Sports
 * <a href="https://watchtvs.live/" target="_blank" rel="noopener noreferrer">WatchTVs</a> - TV
 * <a href="https://www.globalfreetv.com/" target="_blank" rel="noopener noreferrer">Global Free TV</a> - TV / <a href="https://discord.com/invite/pPaerCghRN" target="_blank" rel="noopener noreferrer">Discord</a>
@@ -164,7 +164,7 @@ French / Français
 * <a href="https://aurasports.biz/" target="_blank" rel="noopener noreferrer">AuraSports</a>, <a href="https://aurasports.xyz/" target="_blank" rel="noopener noreferrer">2</a> / <a href="https://discord.gg/NPuBAJZy7Y" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://streamsports99.is" target="_blank" rel="noopener noreferrer">StreamSports99</a> / <a href="https://streamsports99.website/" target="_blank" rel="noopener noreferrer">Mirrors</a> / <a href="https://streamsports99.is/vpns" target="_blank" rel="noopener noreferrer">Bypass Blocks</a> / <a href="https://discord.gg/sUwU528aRn" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://ondemand.st/" target="_blank" rel="noopener noreferrer">OnDemand</a>, <a href="https://www.90minutes.pro/" target="_blank" rel="noopener noreferrer">2</a> - TV / Sports / <a href="https://discord.gg/YhXCDd865K" target="_blank" rel="noopener noreferrer">Discord</a>
-* <a href="https://matchora.st/" target="_blank" rel="noopener noreferrer">⁠Matchora</a>
+* <a href="https://matchora.st/" target="_blank" rel="noopener noreferrer">⁠Matchora</a> / <a href="https://discord.gg/FSnRxxK733" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://watchsports.su/" target="_blank" rel="noopener noreferrer">WatchSports</a>
 * <a href="https://www.bintv.app" target="_blank" rel="noopener noreferrer">BINTV</a> / <a href="https://discord.com/invite/fp3EQjFAJQ" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://strumyk.pk/" target="_blank" rel="noopener noreferrer">Strumyk</a> or <a href="https://strims24.st/" target="_blank" rel="noopener noreferrer">Strims24</a> / <a href="https://strumyk.domains/" target="_blank" rel="noopener noreferrer">Status</a>
@@ -179,21 +179,22 @@ French / Français
 * <a href="https://daddylive.mov/" target="_blank" rel="noopener noreferrer">DaddyLiveHD</a>, <a href="https://daddylive.app/" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://daddylive.li/" target="_blank" rel="noopener noreferrer">3</a> / <a href="https://rentry.co/daddylivehd" target="_blank" rel="noopener noreferrer">Mirrors</a> / <a href="https://t.me/addlist/khVpZrgJToIxNTJl" target="_blank" rel="noopener noreferrer">Telegram</a> / <a href="https://discord.gg/qc4jksxk7a" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://v2.sportsurge.net/" target="_blank" rel="noopener noreferrer">Sportsurge</a>
 * <a href="https://totalsport-ek.st/" target="_blank" rel="noopener noreferrer">TotalSportek</a> or <a href="https://sportsurges.st/" target="_blank" rel="noopener noreferrer">Sportsurge.st</a> / <a href="https://discord.com/invite/mdEsarNMyF" target="_blank" rel="noopener noreferrer">Discord</a>
-* <a href="https://tap4sport.st/" target="_blank" rel="noopener noreferrer">Tap4Sport</a>, <a href="https://tap4sport.pw/" target="_blank" rel="noopener noreferrer">2</a> / <a href="http://tap4sport.link/" target="_blank" rel="noopener noreferrer">Status</a>
+* <a href="https://tap4sport.st/" target="_blank" rel="noopener noreferrer">Tap4Sport</a> / <a href="http://tap4sport.link/" target="_blank" rel="noopener noreferrer">Status</a>
 * <a href="https://gurux.sportsguru.st/" target="_blank" rel="noopener noreferrer">GuruXsports</a>
 * <a href="https://fantasticsoda.com/" target="_blank" rel="noopener noreferrer">⁠Fantastic Soda</a>
 * <a href="https://livelive24.com/" target="_blank" rel="noopener noreferrer">Live24</a>, <a href="https://livelive24.st/" target="_blank" rel="noopener noreferrer">2</a>
 * <a href="https://streameast.ga/" target="_blank" rel="noopener noreferrer">StreamEast</a>, <a href="https://streameast.ph/" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://www.streameast.cf/" target="_blank" rel="noopener noreferrer">3</a>, <a href="https://www.streameast.ch/" target="_blank" rel="noopener noreferrer">4</a>, <a href="https://v2.streameast.ga/" target="_blank" rel="noopener noreferrer">5</a>, <a href="https://www.streameast.fi/" target="_blank" rel="noopener noreferrer">6</a> / <a href="https://status.streamea.st/" target="_blank" rel="noopener noreferrer">Status</a> / <a href="https://v5.gostreameast.link/" target="_blank" rel="noopener noreferrer">Mirrors</a> / <a href="https://t.me/streameastmirror" target="_blank" rel="noopener noreferrer">Telegram</a>
-* <a href="https://freestreams-live1j.pk/" target="_blank" rel="noopener noreferrer">FSL</a> / <a href="https://discord.gg/eXXJzDPchU" target="_blank" rel="noopener noreferrer">Discord</a>
+* <a href="https://freestreams-live1k.pk/" target="_blank" rel="noopener noreferrer">FSL</a> / <a href="https://discord.gg/eXXJzDPchU" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://streamic.st/" target="_blank" rel="noopener noreferrer">⁠Streami</a> / <a href="https://rentry.co/Streami" target="_blank" rel="noopener noreferrer">Status</a>
 * <a href="https://sportontv.stream/" target="_blank" rel="noopener noreferrer">SportOnTV</a> / <a href="https://discord.gg/YhQPSSMps2" target="_blank" rel="noopener noreferrer">Discord</a> / <a href="https://sotproxy.ext.io" target="_blank" rel="noopener noreferrer">Mirrors</a>
 * <a href="https://falconstreams.st/" target="_blank" rel="noopener noreferrer">⁠FalconStreams</a> / <a href="https://discord.gg/FPgKwtXcYV" target="_blank" rel="noopener noreferrer">Discord</a>
-* <a href="https://crichd.at/" target="_blank" rel="noopener noreferrer">CricHD</a>
+* <a href="https://crichd.es/" target="_blank" rel="noopener noreferrer">CricHD</a>
 * <a href="https://thetvapp.plus/" target="_blank" rel="noopener noreferrer">TheTVApp</a>
+* <a href="https://flive.st/" target="_blank" rel="noopener noreferrer">F1 Live</a>
 * <a href="https://www.rerace.lol/sports/" target="_blank" rel="noopener noreferrer">Rerace</a>
 * <a href="https://mainportal66.com/" target="_blank" rel="noopener noreferrer">MainPortal66</a>
 * <a href="https://full90.org/" target="_blank" rel="noopener noreferrer">⁠Full90</a>
-* <a href="https://www.fctv33go.skin/" target="_blank" rel="noopener noreferrer">⁠FCTV33</a> / <a href="https://t.me/madplay77_b" target="_blank" rel="noopener noreferrer">Telegram</a>
+* <a href="https://www.fctv33go.quest/" target="_blank" rel="noopener noreferrer">⁠FCTV33</a> / <a href="https://t.me/madplay77_b" target="_blank" rel="noopener noreferrer">Telegram</a>
 * <a href="https://vipleague.li/" target="_blank" rel="noopener noreferrer">VIP Box Sports</a>, <a href="https://olympiclive.me/" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://fbstream.st/" target="_blank" rel="noopener noreferrer">3</a> / <a href="https://rentry.co/vipbox-mirrors" target="_blank" rel="noopener noreferrer">Mirrors</a>
 * <a href="http://www.fawanews.sc/" target="_blank" rel="noopener noreferrer">FawaNews</a>
 * <a href="https://baked.live/" target="_blank" rel="noopener noreferrer">Baked.live</a> - MMA / Wrestling / <a href="https://discord.com/invite/baked" target="_blank" rel="noopener noreferrer">Discord</a>
@@ -203,8 +204,7 @@ French / Français
 * <a href="https://pitsport.st/" target="_blank" rel="noopener noreferrer">Pitsport</a> - Motorsports
 * <a href="https://racinglap.net/" target="_blank" rel="noopener noreferrer">RacingLap</a> - Motorsports
 * <a href="https://overtakefans.com/" target="_blank" rel="noopener noreferrer">OvertakeFans</a> - Motorsports
-* <a href="https://freef1-live.vercel.app/" target="_blank" rel="noopener noreferrer">FreeF1</a> - Motorsports / <a href="https://discord.com/invite/KYXHCAzhN4" target="_blank" rel="noopener noreferrer">Discord</a>
-* <a href="https://flive.cc.cd/" target="_blank" rel="noopener noreferrer">F1 Live</a> - Motorsports
+* <a href="https://www.freef1.online/" target="_blank" rel="noopener noreferrer">FreeF1</a> - Motorsports / <a href="https://discord.com/invite/KYXHCAzhN4" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://esp32.nontonx.com/" target="_blank" rel="noopener noreferrer">NontonGP</a> - Motorcycle Racing
 * <a href="https://www.reddit.com/r/rugbystreams/" target="_blank" rel="noopener noreferrer">r/rugbystreams</a> - Rugby
 * <a href="https://redd.it/1ibz2yz" target="_blank" rel="noopener noreferrer">Live Snooker Guide</a> - Snooker
