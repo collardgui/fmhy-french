@@ -29,7 +29,7 @@ French / Français
 
 ## ▷ Downloading / Téléchargement
 
-* ⭐ **<a href="https://loadix.fun/" target="_blank" rel="noopener noreferrer">⁠Loadix</a>** - Movies / TV / Anime
+* ⭐ **<a href="https://loadix.cc/" target="_blank" rel="noopener noreferrer">⁠Loadix</a>** - Movies / TV / Anime
 * <a href="https://www.wawacity.press/" target="_blank" rel="noopener noreferrer">WawaCity</a> - Movies / TV / <a href="https://wawacity-info.com/" target="_blank" rel="noopener noreferrer">Status</a> / <a href="https://t.me/Wawacityofficiel" target="_blank" rel="noopener noreferrer">Telegram</a>
 * <a href="https://www.extreme-down.rentals/" target="_blank" rel="noopener noreferrer">Extreme-Down</a> - Video / Audio / Books
 * <a href="https://muaddib-sci-fi.blogspot.com/" target="_blank" rel="noopener noreferrer">MuaDib</a> - Sci-Fi Movies
@@ -74,7 +74,7 @@ French / Français
 * <a href="https://voiranime.cx/" target="_blank" rel="noopener noreferrer">Voiranime</a> - Anime / Sub / 1080p
 * <a href="https://franime.fr/" target="_blank" rel="noopener noreferrer">FRAnime</a> - Anime / Sub / 1080p
 * <a href="https://vostfree.ws/" target="_blank" rel="noopener noreferrer">vostfree</a> - Anime / Sub / 1080p
-* <a href="https://anime-sama.to/" target="_blank" rel="noopener noreferrer">anime-sama</a>, <a href="https://anime-sama.pw/" target="_blank" rel="noopener noreferrer">2</a> - Anime
+* <a href="https://anime-sama.tv/" target="_blank" rel="noopener noreferrer">anime-sama</a>, <a href="https://anime-sama.pw/" target="_blank" rel="noopener noreferrer">2</a> - Anime
 * <a href="https://french-anime.com/" target="_blank" rel="noopener noreferrer">French Anime</a> - Anime / Sub / 1080p
 * <a href="https://dessinanime.cc/" target="_blank" rel="noopener noreferrer">dessinanime</a> - Cartoons / Anime
 * <a href="https://miaw.ltd/" target="_blank" rel="noopener noreferrer">Miaw Sports</a> - Live TV / Sports
@@ -121,6 +121,7 @@ French / Français
 * <a href="https://titantv.com/" target="_blank" rel="noopener noreferrer">TitanTV</a> - Live TV Listings / TV Schedule
 * <a href="https://kool.ws/" target="_blank" rel="noopener noreferrer">kool.to</a>, <a href="https://huhu.to/" target="_blank" rel="noopener noreferrer">huhu.to</a>, <a href="https://vavoo.to/" target="_blank" rel="noopener noreferrer">vavoo.to</a> or <a href="https://oha.to/" target="_blank" rel="noopener noreferrer">oha.to</a> - TV / Sports / European
 * <a href="https://www.1tube.org/live-tv" target="_blank" rel="noopener noreferrer">1TUbe</a> - TV / Sports
+* <a href="https://isliberty.org/" target="_blank" rel="noopener noreferrer">⁠isLiberty</a> - TV
 * <a href="https://tvnow.st/" target="_blank" rel="noopener noreferrer">⁠TVNow</a> - TV / Sports
 * <a href="https://matchora.st/channels" target="_blank" rel="noopener noreferrer">⁠Matchora</a> - TV / Sports / <a href="https://discord.gg/FSnRxxK733" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://play.xumo.com/networks" target="_blank" rel="noopener noreferrer">Xumo Play</a> - TV / US Only
@@ -193,7 +194,6 @@ French / Français
 * <a href="https://thetvapp.plus/" target="_blank" rel="noopener noreferrer">TheTVApp</a>
 * <a href="https://flive.st/" target="_blank" rel="noopener noreferrer">F1 Live</a>
 * <a href="https://www.rerace.lol/sports/" target="_blank" rel="noopener noreferrer">Rerace</a>
-* <a href="https://mainportal66.com/" target="_blank" rel="noopener noreferrer">MainPortal66</a>
 * <a href="https://www.fctv33go.quest/" target="_blank" rel="noopener noreferrer">⁠FCTV33</a> / <a href="https://t.me/madplay77_b" target="_blank" rel="noopener noreferrer">Telegram</a>
 * <a href="https://vipleague.li/" target="_blank" rel="noopener noreferrer">VIP Box Sports</a>, <a href="https://olympiclive.me/" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://fbstream.st/" target="_blank" rel="noopener noreferrer">3</a> / <a href="https://rentry.co/vipbox-mirrors" target="_blank" rel="noopener noreferrer">Mirrors</a>
 * <a href="http://www.fawanews.sc/" target="_blank" rel="noopener noreferrer">FawaNews</a>
