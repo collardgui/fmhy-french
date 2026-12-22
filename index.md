@@ -194,7 +194,7 @@ French / Français
 * <a href="https://thetvapp.plus/" target="_blank" rel="noopener noreferrer">TheTVApp</a>
 * <a href="https://flive.st/" target="_blank" rel="noopener noreferrer">F1 Live</a>
 * <a href="https://www.rerace.lol/sports/" target="_blank" rel="noopener noreferrer">Rerace</a>
-* <a href="https://www.fctv33go.quest/" target="_blank" rel="noopener noreferrer">⁠FCTV33</a> / <a href="https://t.me/madplay77_b" target="_blank" rel="noopener noreferrer">Telegram</a>
+* <a href="https://www.fctv33go.rest/" target="_blank" rel="noopener noreferrer">⁠FCTV33</a> / <a href="https://t.me/madplay77_b" target="_blank" rel="noopener noreferrer">Telegram</a>
 * <a href="https://vipleague.li/" target="_blank" rel="noopener noreferrer">VIP Box Sports</a>, <a href="https://olympiclive.me/" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://fbstream.st/" target="_blank" rel="noopener noreferrer">3</a> / <a href="https://rentry.co/vipbox-mirrors" target="_blank" rel="noopener noreferrer">Mirrors</a>
 * <a href="http://www.fawanews.sc/" target="_blank" rel="noopener noreferrer">FawaNews</a>
 * <a href="https://baked.live/" target="_blank" rel="noopener noreferrer">Baked.live</a> - MMA / Wrestling / <a href="https://discord.com/invite/baked" target="_blank" rel="noopener noreferrer">Discord</a>
