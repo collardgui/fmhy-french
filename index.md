@@ -176,6 +176,7 @@ French / Français
 * <a href="https://ntv.cx/" target="_blank" rel="noopener noreferrer">NTV</a>, <a href="https://ntvs.cx/" target="_blank" rel="noopener noreferrer">2</a> / <a href="https://discord.gg/uY3ud5gcpW" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://livetv.sx/enx/" target="_blank" rel="noopener noreferrer">LiveTV</a>
 * <a href="https://scorezonetv.cv/" target="_blank" rel="noopener noreferrer">⁠ScoreZone TV</a>
+* <a href="https://cinevid.link/" target="_blank" rel="noopener noreferrer">⁠Cinevid</a>
 * <a href="https://daddylive.mov/" target="_blank" rel="noopener noreferrer">DaddyLiveHD</a>, <a href="https://daddylive.app/" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://daddylive.li/" target="_blank" rel="noopener noreferrer">3</a> / <a href="https://rentry.co/daddylivehd" target="_blank" rel="noopener noreferrer">Mirrors</a> / <a href="https://t.me/addlist/khVpZrgJToIxNTJl" target="_blank" rel="noopener noreferrer">Telegram</a> / <a href="https://discord.gg/qc4jksxk7a" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://livelive24.com/" target="_blank" rel="noopener noreferrer">Live24</a>, <a href="https://livelive24.st/" target="_blank" rel="noopener noreferrer">2</a>
 * <a href="https://v2.sportsurge.net/" target="_blank" rel="noopener noreferrer">Sportsurge</a>
