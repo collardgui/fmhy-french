@@ -21,7 +21,7 @@ French / Français
 * <a href="https://remonterletemps.ign.fr" target="_blank" rel="noopener noreferrer">Remonterletemps</a> - France Geographic / Forestry Info and Maps
 * <a href="https://www.noosfere.org/" target="_blank" rel="noopener noreferrer">nooSFere</a> - Science Fiction Media Database
 * <a href="https://perspective.usherbrooke.ca/" target="_blank" rel="noopener noreferrer">Perspective Monde</a> - Datasets / Statistics
-* <a href="https://carto.tchoo.net/" target="_blank" rel="noopener noreferrer">carto.tchoo</a> - Live Train Map
+* <a href="https://carto.tchoo.net/" target="_blank" rel="noopener noreferrer">carto.tchoo</a> or <a href="https://trayn.fr/" target="_blank" rel="noopener noreferrer">⁠Trayn</a> - Live Train Maps / Tracking
 * <a href="https://www.prix-carburants.gouv.fr/" target="_blank" rel="noopener noreferrer">Prix Carburants</a> - Gas Prices
 * <a href="https://donnons.org/" target="_blank" rel="noopener noreferrer">Donnons</a> or <a href="https://www.geev.com/" target="_blank" rel="noopener noreferrer">⁠Geev</a> - Free Stuff Exchange / Gifting
 * <a href="https://www.sgb-fss.ch/signsuisse/fr/" target="_blank" rel="noopener noreferrer">Signsuisse</a>, <a href="https://lsfdico.injs-metz.fr/" target="_blank" rel="noopener noreferrer">lsfdico</a> or <a href="https://lsq-fr.ca/" target="_blank" rel="noopener noreferrer">LSQ</a> - French Sign Language Dictionaries
@@ -46,7 +46,7 @@ French / Français
 ## ▷ Streaming
 
 * ⭐ **<a href="https://flixvision.xyz/" target="_blank" rel="noopener noreferrer">⁠FlixVison</a>** - Movies / TV / Anime
-* <a href="https://pirvab.com/" target="_blank" rel="noopener noreferrer">yablom</a> - Movies / TV / Anime
+* <a href="https://pirvab.com/" target="_blank" rel="noopener noreferrer">yablom</a>, <a href="https://dadfoz.com/" target="_blank" rel="noopener noreferrer">2</a> - Movies / TV / Anime
 * <a href="https://fs27.lol/" target="_blank" rel="noopener noreferrer">French Stream</a>, <a href="https://fsurl.top/" target="_blank" rel="noopener noreferrer">2</a> - Movies / TV / Anime / <a href="https://fstream.info/" target="_blank" rel="noopener noreferrer">Status</a>
 * <a href="https://purstream.wiki/" target="_blank" rel="noopener noreferrer">⁠Purstream</a> - Movies / TV / Anime
 * <a href="https://aether.ist/" target="_blank" rel="noopener noreferrer">Aether</a>, <a href="https://aether.cx/" target="_blank" rel="noopener noreferrer">2</a> - Movies / TV / Anime / Auto-Next / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md" target="_blank" rel="noopener noreferrer">Extensions</a> / <a href="https://discord.gg/MadMF7xb5q" target="_blank" rel="noopener noreferrer">Discord</a>
@@ -115,7 +115,7 @@ French / Français
 ## Live TV
 
 * 🌐 **<a href="https://www.tvchannellists.com/" target="_blank" rel="noopener noreferrer">TVCL</a>** - TV Channel Index
-* ⭐ **<a href="https://ntv.st/" target="_blank" rel="noopener noreferrer">NTV</a>**, <a href="https://ntvs.cx/" target="_blank" rel="noopener noreferrer">2</a> - TV / Sports / Aggregator / <a href="https://ntvx.link/" target="_blank" rel="noopener noreferrer">Mirrors</a> / <a href="https://discord.gg/uY3ud5gcpW" target="_blank" rel="noopener noreferrer">Discord</a>
+* ⭐ **<a href="https://ntv.st/" target="_blank" rel="noopener noreferrer">NTV</a>**, <a href="https://ntvstream.top/" target="_blank" rel="noopener noreferrer">2</a> - TV / Sports / Aggregator / <a href="https://ntvx.link/" target="_blank" rel="noopener noreferrer">Mirrors</a> / <a href="https://discord.gg/uY3ud5gcpW" target="_blank" rel="noopener noreferrer">Discord</a>
 * ⭐ **<a href="https://thedaddy.li/" target="_blank" rel="noopener noreferrer">DaddyLive TV</a>**, <a href="https://daddylive.pk/" target="_blank" rel="noopener noreferrer">2</a> - TV / Sports / <a href="https://t.me/+8uBUT1-0B741NTll" target="_blank" rel="noopener noreferrer">Telegram</a>
 * ⭐ **<a href="https://famelack.com/" target="_blank" rel="noopener noreferrer">Famelack</a>** - TV / Sports / Globe Style
 * <a href="https://titantv.com/" target="_blank" rel="noopener noreferrer">TitanTV</a> - Live TV Listings / TV Schedule
@@ -168,6 +168,7 @@ French / Français
 * <a href="https://matchora.st/" target="_blank" rel="noopener noreferrer">⁠Matchora</a> / <a href="https://discord.gg/FSnRxxK733" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://watchsports.su/" target="_blank" rel="noopener noreferrer">WatchSports</a>
 * <a href="https://www.bintv.app" target="_blank" rel="noopener noreferrer">BINTV</a> / <a href="https://discord.com/invite/fp3EQjFAJQ" target="_blank" rel="noopener noreferrer">Discord</a>
+* <a href="https://xyzstreams.space/" target="_blank" rel="noopener noreferrer">xyzstreams</a>
 * <a href="https://strumyk.pk/" target="_blank" rel="noopener noreferrer">Strumyk</a> or <a href="https://strims24.st/" target="_blank" rel="noopener noreferrer">Strims24</a> / <a href="https://strumyk.domains/" target="_blank" rel="noopener noreferrer">Status</a>
 * <a href="https://offside.st/" target="_blank" rel="noopener noreferrer">⁠offside.</a> / <a href="https://discord.com/invite/pyw4vQNDXC" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://reedstreams.pk/" target="_blank" rel="noopener noreferrer">Reedstreams</a>, <a href="https://reedstreams.st/" target="_blank" rel="noopener noreferrer">2</a> - Stream Aggregator / <a href="https://reedstreams.link/" target="_blank" rel="noopener noreferrer">Mirrors</a>
