@@ -50,7 +50,7 @@ French / Français
 * <a href="https://purstream.bot/" target="_blank" rel="noopener noreferrer">⁠Purstream</a> - Movies / TV / Anime / <a href="https://purstream.wiki/" target="_blank" rel="noopener noreferrer">Status</a>
 * <a href="https://aether.ist/" target="_blank" rel="noopener noreferrer">Aether</a>, <a href="https://aether.cx/" target="_blank" rel="noopener noreferrer">2</a> - Movies / TV / Anime / Auto-Next / <a href="https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/movie-web-sources.md" target="_blank" rel="noopener noreferrer">Extensions</a> / <a href="https://discord.gg/MadMF7xb5q" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://frembed.blog/" target="_blank" rel="noopener noreferrer">frembed</a> - Movies / TV / Anime / Dub
-* <a href="https://movix.ninja/" target="_blank" rel="noopener noreferrer">Movix</a> - Movies / TV / Anime
+* <a href="https://movix.taxi/" target="_blank" rel="noopener noreferrer">Movix</a>, <a href="https://movix.online/" target="_blank" rel="noopener noreferrer">2</a> - Movies / TV / Anime
 * <a href="https://miaw.tv/" target="_blank" rel="noopener noreferrer">Miaw</a>, <a href="https://miaw.info/" target="_blank" rel="noopener noreferrer">2</a> - Movies / TV / Anime / <a href="https://discord.gg/miawtv" target="_blank" rel="noopener noreferrer">Discord</a>
 * <a href="https://www.dulourd.boo/" target="_blank" rel="noopener noreferrer">dulourd</a> - Movies / TV / Geoblocked
 * <a href="https://bowdtv.com/" target="_blank" rel="noopener noreferrer">⁠Bowd</a> - Movies / TV / Live TV
