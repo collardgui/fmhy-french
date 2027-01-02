@@ -201,6 +201,7 @@ French / Français
 * <a href="https://vipleague.li/" target="_blank" rel="noopener noreferrer">VIP Box Sports</a>, <a href="https://olympiclive.me/" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://fbstream.st/" target="_blank" rel="noopener noreferrer">3</a> / <a href="https://rentry.co/vipbox-mirrors" target="_blank" rel="noopener noreferrer">Mirrors</a>
 * <a href="http://www.fawanews.sc/" target="_blank" rel="noopener noreferrer">FawaNews</a>
 * <a href="https://baked.live/" target="_blank" rel="noopener noreferrer">Baked.live</a> - MMA / Wrestling / <a href="https://discord.com/invite/baked" target="_blank" rel="noopener noreferrer">Discord</a>
+* <a href="https://ring-channel-tv.emergent.host/" target="_blank" rel="noopener noreferrer">⁠SlamVision</a> - Retro Wrestling
 * <a href="https://guidetv.live/" target="_blank" rel="noopener noreferrer">Guide TV</a> - Football
 * <a href="https://nbamonster.com/" target="_blank" rel="noopener noreferrer">NBAMonster</a> - Basketball
 * <a href="https://onhockey.tv/" target="_blank" rel="noopener noreferrer">OnHockey</a> - Hockey
